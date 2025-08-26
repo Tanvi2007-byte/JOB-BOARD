@@ -1,0 +1,135 @@
+/* General layout */
+.home {
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2563eb;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+}
+
+.nav-buttons a {
+  margin-left: 15px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.login-btn { color: #2563eb; }
+.post-btn { background: #f3f4f6; color: #111; }
+.signup-btn { background: #2563eb; color: #fff; }
+
+/* Hero */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 60px 40px;
+}
+
+.hero-left {
+  flex: 1;
+  padding-right: 40px;
+}
+
+.hero-left h2 {
+  font-size: 36px;
+  line-height: 1.3;
+}
+
+.hero-left h2 span {
+  color: #2563eb;
+}
+
+.hero-buttons {
+  margin-top: 20px;
+}
+
+.hire-btn, .find-btn {
+  padding: 10px 18px;
+  border-radius: 8px;
+  margin-right: 12px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.hire-btn { background: #2563eb; color: #fff; }
+.find-btn { background: #f3f4f6; color: #111; }
+
+/* Right Section */
+.hero-right {
+  flex: 1;
+  background: #fafafa;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.job-card {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  background: #fff;
+  margin: 8px 0;
+  border-radius: 10px;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+
+.job-card:hover {
+  background: #f9fafb;
+}
+
+.job-title { font-weight: bold; }
+.job-details { font-size: 14px; color: #666; }
+.posted { font-size: 13px; color: #999; }
+
+/* Companies */
+.companies {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.company-logos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.company-box {
+  background: #fff;
+  padding: 12px 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  font-weight: 500;
+}
